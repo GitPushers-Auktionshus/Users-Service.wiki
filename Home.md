@@ -28,3 +28,7 @@ Password som oprettes, får et salt og bliver hashet med hjælp fra **BCrypt.net
 
 Henter en specifik bruger fra databasen ud fra deres BrugerId.
 <br>Returnerer alt information om brugeren med det tilhørende BrugerId.
+
+## Dependencies
+* BCrypt.net
+* MongoDB.driver
