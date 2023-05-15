@@ -5,7 +5,7 @@
 
 ## API Endpoints
 
-### [POST] /users/[addUser](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UserServiceAPI/Controllers/UsersController.cs#L49)
+### [POST] /users/[addUser](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L55)
 
 Opretter en ny bruger i databasen.
 Modtager et JSON-dokument med denne format:
@@ -24,7 +24,7 @@ Modtager et JSON-dokument med denne format:
 ```
 Password som oprettes, får et salt og bliver hashet med hjælp fra **BCrypt.net** pakken, inden den gemmes i databasen.
 
-### [GET] /users/[getUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UserServiceAPI/Controllers/UsersController.cs#L49)
+### [GET] /users/[getUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L41)
 
 Henter en specifik bruger fra databasen ud fra deres BrugerId.
 <br>Returnerer alt information om brugeren med det tilhørende BrugerId.
