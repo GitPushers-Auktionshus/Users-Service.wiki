@@ -27,4 +27,4 @@ Password som oprettes, får et salt og bliver hashet med hjælp fra **BCrypt.net
 ### [GET] /users/[getUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UserServiceAPI/Controllers/UsersController.cs#L49)
 
 Henter en specifik bruger fra databasen ud fra deres BrugerId.
-<br>Returnerer hele brugeren og alt information.
+<br>Returnerer alt information om brugeren med det tilhørende BrugerId.
