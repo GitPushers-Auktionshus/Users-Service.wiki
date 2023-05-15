@@ -1,11 +1,11 @@
 # Users-Service Dokumentation
 
 **Users-service** håndterer brugere i `Users\user` Database\collection.
-Man kan tilgå servicen igennem Nginx-servicen som ruter den igennem port 4000: `localhost:4000/user/`
+<br>Man kan tilgå servicen igennem Nginx-servicen som ruter den igennem port 4000: `localhost:4000/users/`
 
 ## API Endpoints
 
-### [POST] /user/[addUser](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UserServiceAPI/Controllers/UsersController.cs#L49)
+### [POST] /users/[addUser](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UserServiceAPI/Controllers/UsersController.cs#L49)
 
 Opretter en ny bruger i databasen.
 Modtager et JSON-dokument med denne format:
@@ -22,3 +22,9 @@ Modtager et JSON-dokument med denne format:
 	"Username": "string"
 }
 ```
+Password som oprettes, får et salt og bliver hashet med hjælp fra **BCrypt.net** pakken, inden den gemmes i databasen.
+
+### [GET] /users/[getUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UserServiceAPI/Controllers/UsersController.cs#L49)
+
+Henter en specifik bruger fra databasen ud fra deres BrugerId.
+<br>Returnerer hele brugeren og alt information.
