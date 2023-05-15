@@ -29,6 +29,9 @@ Password som oprettes, får et salt og bliver hashet med hjælp fra **BCrypt.net
 Henter en specifik bruger fra databasen ud fra deres BrugerId.
 <br>Returnerer alt information om brugeren med det tilhørende BrugerId.
 
+### [GET] /users/[getAllUsers](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L48)
+Henter alle brugere fra databasen og returnere dem i en liste med User.
+
 ## Dependencies
 * BCrypt.net
 * MongoDB.driver
