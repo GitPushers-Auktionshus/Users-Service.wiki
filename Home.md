@@ -1,4 +1,4 @@
-# Users-service
+# Users-service Dokumentation
 
 **Users-service** håndterer brugere i `Users\user` Database\collection.
 Man kan tilgå servicen igennem Nginx-servicen som ruter den igennem port 4000: `localhost:4000/user/`
