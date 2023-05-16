@@ -26,14 +26,14 @@ Password som oprettes, får et salt og bliver hashet med hjælp fra **BCrypt.net
 
 ### [GET] /users/[getUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L41)
 
-Henter en specifik bruger fra databasen ud fra deres BrugerId.
-<br>Returnerer alt information om brugeren med det tilhørende BrugerId.
+Henter en specifik bruger fra databasen ud fra deres UserId.
+<br>Returnerer alt information om brugeren med det tilhørende UserId.
 
 ### [GET] /users/[getAllUsers](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L48)
 Henter alle brugere fra databasen og returnere dem i en liste med User.
 
 ### [DELETE] /users/[deleteUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L51)
-Sletter en bruger fra databasen med samme userId som sendes med i stien
+Sletter en bruger fra databasen med samme userId som sendes med i stien.
 
 ## Dependencies
 * BCrypt.net
