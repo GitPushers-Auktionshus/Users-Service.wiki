@@ -32,6 +32,9 @@ Henter en specifik bruger fra databasen ud fra deres BrugerId.
 ### [GET] /users/[getAllUsers](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L48)
 Henter alle brugere fra databasen og returnere dem i en liste med User.
 
+### [DELETE] /users/[deleteUser]/{userId}(https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L51)
+Sletter en bruger fra databasen med samme userId som sendes med i stien
+
 ## Dependencies
 * BCrypt.net
 * MongoDB.driver
