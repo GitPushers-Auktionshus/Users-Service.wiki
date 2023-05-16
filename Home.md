@@ -35,6 +35,22 @@ Henter alle brugere fra databasen og returnere dem i en liste med User.
 ### [DELETE] /users/[deleteUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L51)
 Sletter en bruger fra databasen med samme userId som sendes med i stien.
 
+### [PUT] /users/[updateUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L60)
+Updaterer en bruger i databasen. Kan ikke opdatere password eller brugerId.
+<br>Modtager et JSON-dokument med denne format:
+```
+{
+	"FirstName": "string",
+	"LastName": "string",
+	"Address": "string",
+	"Phone": "string",
+	"Email": "string",
+	"Verified": bool,
+	"Rating": double,
+	"Username": "string"
+}
+```
+
 ## Dependencies
 * BCrypt.net
 * MongoDB.driver
