@@ -36,7 +36,7 @@ Henter alle brugere fra databasen og returnere dem i en liste med User.
 Sletter en bruger fra databasen med samme userId som sendes med i stien.
 
 ### [PUT] /users/[updateUser/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L60)
-Updaterer en bruger i databasen. Kan ikke opdatere password eller brugerId.
+Opdaterer en bruger i databasen. Kan ikke opdatere password eller brugerId.
 <br>Modtager et JSON-dokument med denne format:
 ```
 {
@@ -48,6 +48,15 @@ Updaterer en bruger i databasen. Kan ikke opdatere password eller brugerId.
 	"Verified": bool,
 	"Rating": double,
 	"Username": "string"
+}
+```
+
+### [PUT] /users/[updatePassword/{userId}](https://github.com/GitPushers-Auktionshus/Users-Service/blob/develop/UsersServiceAPI/Controllers/UsersController.cs#L70)
+Opdaterer en brugers password i databasen.
+<br>Modtager et JSON-dokument med denne format:
+```
+{
+	"Password": "string",
 }
 ```
 
