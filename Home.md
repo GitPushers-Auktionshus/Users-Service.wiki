@@ -60,6 +60,8 @@ Opdaterer en brugers password i databasen.
 }
 ```
 
-## Dependencies
+## Dependencies & Packages
 * BCrypt.net
 * MongoDB.driver
+* NLog
+* NLog.Web.AspNetCore
