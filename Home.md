@@ -65,3 +65,4 @@ Opdaterer en brugers password i databasen.
 * MongoDB.driver
 * NLog
 * NLog.Web.AspNetCore
+* NLog.Targets.Loki
