@@ -48,6 +48,7 @@ Opdaterer en bruger i databasen. Kan ikke opdatere password eller brugerId.
 	"Verified": bool,
 	"Rating": double,
 	"Username": "string"
+        "Password": "string"
 }
 ```
 
@@ -56,7 +57,15 @@ Opdaterer en brugers password i databasen.
 <br>Modtager et JSON-dokument med denne format:
 ```
 {
-	"Password": "string",
+	"FirstName": "string",
+	"LastName": "string",
+	"Address": "string",
+	"Phone": "string",
+	"Email": "string",
+	"Verified": bool,
+	"Rating": double,
+	"Username": "string"
+        "Password": "string"
 }
 ```
 
