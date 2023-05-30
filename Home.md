@@ -69,6 +69,19 @@ Opdaterer en brugers password i databasen.
 }
 ```
 
+### [POST] /users/[addAuctionhouse](https://github.com/GitPushers-Auktionshus/Users-Service/blob/d5aeac253b828a1042e1192f3992b27a80dc8a64/UsersServiceAPI/Controllers/UsersController.cs#LL113C1-L113C1)
+
+Opretter et nyt auktionshus i databasen.
+
+Modtager et JSON-dokument med denne format:
+```
+{
+	"Name": "string",
+	"Address": "string",
+	"CvrNumber": "string"
+}
+```
+
 ## Dependencies & Packages
 * BCrypt.net
 * MongoDB.driver
